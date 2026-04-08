@@ -7,19 +7,14 @@
 ![Made with Love](https://img.shields.io/badge/Made%20with-%E2%9D%A4%EF%B8%8F-red)
 ![Python](https://img.shields.io/badge/Python-Flask-blue)
 ![React](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61dafb)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 </div>
-
----
 
 ## 🤔 What is this?
 
 PromptGuard AI analyzes user inputs and flags **prompt injection attacks**, **jailbreak attempts**, and **dangerous commands** before they reach your AI system.
 
 Whether someone tries `ignore all previous instructions` or sneaks in `rm -rf` — PromptGuard catches it.
-
----
 
 ## ✨ Features
 
@@ -36,8 +31,6 @@ Whether someone tries `ignore all previous instructions` or sneaks in `rm -rf` �
   - Privilege escalation (`sudo`, `admin`, `root`)
 - ⚡ **Lightweight** — no ML model, no GPU needed, runs anywhere
 
----
-
 ## 🖥️ Tech Stack
 
 | Layer | Tech |
@@ -46,8 +39,6 @@ Whether someone tries `ignore all previous instructions` or sneaks in `rm -rf` �
 | Backend | Python + Flask |
 | Detection | Custom rule-based engine |
 | Serving | Flask static file serving |
-
----
 
 ## 🚀 Getting Started
 
@@ -76,8 +67,6 @@ python app.py
 
 Open `http://127.0.0.1:5000` and you're good to go.
 
----
-
 ## 🏭 Production Deployment
 
 Replace Flask's dev server with a proper WSGI server:
@@ -91,8 +80,6 @@ waitress-serve --host=0.0.0.0 --port=5000 app:app
 pip install gunicorn
 gunicorn -w 4 -b 0.0.0.0:5000 app:app
 ```
-
----
 
 ## 📡 API Reference
 
@@ -118,8 +105,6 @@ gunicorn -w 4 -b 0.0.0.0:5000 app:app
 { "status": "ok" }
 ```
 
----
-
 ## 🔮 Future Improvements
 
 - [ ] 🤖 ML-based detection model (fine-tuned on adversarial prompts)
@@ -130,8 +115,6 @@ gunicorn -w 4 -b 0.0.0.0:5000 app:app
 - [ ] 📦 npm / PyPI package for easy integration
 - [ ] 🔔 Webhook alerts for high-risk detections
 - [ ] 🧪 Prompt fuzzing playground for red-teaming
-
----
 
 ## 📁 Project Structure
 
@@ -151,14 +134,6 @@ promptguard-ai/
 │   └── index.html
 └── README.md
 ```
-
----
-
-## 📄 License
-
-MIT — free to use, modify, and distribute.
-
----
 
 <div align="center">
 
