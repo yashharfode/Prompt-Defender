@@ -7,7 +7,6 @@
 ![Made with Love](https://img.shields.io/badge/Made%20with-%E2%9D%A4%EF%B8%8F-red)
 ![Python](https://img.shields.io/badge/Python-Flask-blue)
 ![React](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61dafb)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 </div>
 
